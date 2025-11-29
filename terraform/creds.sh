@@ -1,0 +1,1 @@
+export TWC_TOKEN=$(twc config dump | awk -F'=' '{print $2}' | sed 's/\"//g' | xargs)
